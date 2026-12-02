@@ -7,11 +7,10 @@
 <meta name="theme-color" content="#FBF5F2">
 <title>Mama Olya &amp; Lera — выбери вариант</title>
 <meta name="description" content="Черновик сайта-приложения Mama Olya &amp; Lera. Выбери вариант A или B.">
-<link rel="icon" href="assets/img/olya-lera.jpg">
-<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="icon" id="favicon" href="">
+<link rel="apple-touch-icon" id="apple-icon" href="">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
-@font-face{font-family:Fredoka;src:url(assets/fonts/Fredoka.ttf);font-weight:300 700;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{min-height:100%;}
 body{
@@ -64,14 +63,14 @@ h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;font-size:clamp(26px,
 <body>
 <main class="wrap">
   <div class="brand">
-    <img src="assets/img/logo.png" alt="Mama Olya &amp; Lera">
+    <img id="emb-logo" class="logo" alt="Mama Olya &amp; Lera" src="">
     <span class="badge">Черновик · Draft</span>
   </div>
   <h1>Какой вариант тебе ближе?</h1>
   <p class="lead">Это <b>черновик</b> сайта-приложения, не живой сайт. Нажми карточку — откроется на телефоне. Потом можно переключить A и B вверху экрана.</p>
   <div class="grid">
     <a class="card a" href="app.html?v=a">
-      <div class="ph"><img src="assets/img/preview-a.jpg" alt="Вариант A Lembut — главный экран"></div>
+      <div class="ph"><img id="emb-preview-a" alt="Вариант A Lembut — главный экран" src=""></div>
       <div class="body">
         <span class="tag a">Вариант A</span>
         <h2>Lembut</h2>
@@ -80,7 +79,7 @@ h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;font-size:clamp(26px,
       </div>
     </a>
     <a class="card b" href="app.html?v=b">
-      <div class="ph"><img src="assets/img/preview-b.jpg" alt="Вариант B Ceria — главный экран"></div>
+      <div class="ph"><img id="emb-preview-b" alt="Вариант B Ceria — главный экран" src=""></div>
       <div class="body">
         <span class="tag b">Вариант B</span>
         <h2>Ceria</h2>
@@ -91,5 +90,20 @@ h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;font-size:clamp(26px,
   </div>
   <p class="note">Bahasa Indonesia — язык по умолчанию внутри приложения, русский включается кнопкой ID · RU. Это не mamaolyalera.com, туда ничего не выкладывалось.</p>
 </main>
+<script src="assets/embed-1.js"></script>
+<script src="assets/embed-2.js"></script>
+<script src="assets/embed-3.js"></script>
+<script src="assets/embed-4.js"></script>
+<script src="assets/embed-5.js"></script>
+<script src="assets/embed-6.js"></script>
+<script src="assets/embed-7.js"></script>
+<script src="assets/embed-8.js"></script>
+<script>
+(function(){var E=window.EMB||{};function s(id,k){var el=document.getElementById(id);if(!el||!E[k])return; if(el.tagName==="IMG")el.src=E[k]; else el.href=E[k];}
+s('emb-logo','logo');s('emb-preview-a','preview-a');s('emb-preview-b','preview-b');
+s('favicon','olya-lera');s('apple-icon','icon-180');
+})();
+</script>
+
 </body>
 </html>

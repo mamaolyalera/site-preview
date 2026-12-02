@@ -1,5 +1,4 @@
 /* ===== Mama Olya & Lera — app-like site. Theme A "Lembut" (soft premium), Theme B "Ceria" (playful) ===== */
-@font-face{font-family:Fredoka;src:url(assets/fonts/Fredoka.ttf);font-weight:300 700;font-display:swap}
 :root{
   --bg:#FBF5F2; --bg2:#F6ECE8; --card:#FFFFFF; --ink:#3B2433; --ink2:#7A6170; --line:#EEDFE0;
   --acc:#B4567A; --acc-ink:#fff; --acc2:#8E6BB8; --soft:#F7E6EC; --lav:#EEE7F7;
